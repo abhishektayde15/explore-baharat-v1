@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const chat = document.getElementById("chat");
     const sendBtn = document.getElementById("send-btn");
 
-    const BACKEND_URL = 'http://localhost:3000/chat';
+    const BACKEND_URL = 'https://explore-bharat-api.onrender.com/chat';
 
     form.addEventListener("submit", async function (event) {
         event.preventDefault();
