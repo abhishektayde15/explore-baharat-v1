@@ -418,15 +418,26 @@ document.addEventListener("DOMContentLoaded", () => {
     closeCheckout.addEventListener('click', () => checkoutOverlay.setAttribute('aria-hidden', 'true'));
 
     checkoutForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        let subtotal = Object.values(CART).reduce((sum, item) => sum + item.price * item.qty, 0);
-        addPoints(subtotal);
-        showFlashMessage('Order placed successfully! Thank you.');
-        CART = {};
-        saveCart();
-        checkoutOverlay.setAttribute('aria-hidden', 'true');
-        closeCart();
-    });
+    e.preventDefault();
+    let subtotal = Object.values(CART).reduce((sum, item) => sum + item.price * item.qty, 0);
+
+    const couponInput = document.getElementById('coupon-input');
+    const couponCode = couponInput.value.trim();
+    const userCoupon = JSON.parse(localStorage.getItem('userCoupon'));
+
+    if (couponCode && userCoupon && couponCode === userCoupon.code) {
+        // Points ko 0 set karein
+        localStorage.setItem('bharatPoints', '0');
+        showFlashMessage('Coupon applied successfully! Your points have been reset.');
+    }
+
+    addPoints(subtotal);
+    showFlashMessage('Order placed successfully! Thank you.');
+    CART = {};
+    saveCart();
+    checkoutOverlay.setAttribute('aria-hidden', 'true');
+    closeCart();
+});
 
     productListingForm.addEventListener('submit', (e) => {
         e.preventDefault();

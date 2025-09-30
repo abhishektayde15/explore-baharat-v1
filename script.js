@@ -16,25 +16,25 @@
     {
       name: "Rajwada Palace",
       desc: "Historic palace in the city center.",
-      vr_embed_code: '<iframe src="https://www.google.com/maps/embed?pb=!4v1758979185645!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VrYURaeWdF!2m2!1d22.7007388764764!2d75.84715274126395!3f139.52315!4f14.718969999999999!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'
+      vr_embed_code: '<iframe src="https://www.google.com/maps/embed?pb=!4v1759215429407!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJREJ6dVN3Tnc.!2m2!1d22.71779384484497!2d75.85443508220321!3f346.02288225019197!4f10.240626580398754!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'
     },
     {
       name: "Lal Bagh Palace",
       desc: "Grand 19th-century palace on the banks of Khan River.",
-      img:"indore/images/lalbagh.jpg",
+      img:"Indore/images/lalbagh.jpg",
      "vr_embed_code": `<iframe src="https://www.google.com/maps/embed?pb=!4v1758963204239!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VrYURaeWdF!2m2!1d22.7007388764764!2d75.84715274126395!3f194.79083215190397!4f0.21574413372469792!5f0.4000000000000002" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
     },
    {
      name: "Anpuran temple",
      desc:"Temple",
-     img:"indore/images/annapurna.jpg",
+     img:"Indore/images/annapurna.jpg",
      vr_embed_code:`<iframe src="https://www.google.com/maps/embed?pb=!4v1758979775837!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRFZtNEtsWlE.!2m2!1d22.69016207370078!2d75.83775543967256!3f260!4f0!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
 
    },
    {
      name: "Khajrana Ganesh Temple",
      desc:"Temple",
-     img:"indore/images/khajrana.jpg",
+     img:"Indore/images/khajrana.jpg",
      vr_embed_code:`<iframe src="https://www.google.com/maps/embed?pb=!4v1758980273377!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRHVfcm1jN3dF!2m2!1d22.73114779109273!2d75.90824307795309!3f280!4f0!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
 
 
@@ -402,13 +402,13 @@ function createCard(item, type) {
 
     localStorage.setItem('lastVisitedState', state.id);
 
-    const visitedStates = JSON.parse(sessionStorage.getItem('visitedStates') || '{}');
+    const visitedStates = JSON.parse(localStorage.getItem('visitedStates') || '{}');
     if (!visitedStates[stateId]) {
         setTimeout(() => {
              addPoints(1, `+1 Point for visiting ${stateId}!`);
         }, 1000);
         visitedStates[stateId] = true;
-        sessionStorage.setItem('visitedStates', JSON.stringify(visitedStates));
+        localStorage.setItem('visitedStates', JSON.stringify(visitedStates));
     }
 
     const banner = $("#stateBanner");
@@ -861,11 +861,11 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function getPoints() {
-    return parseInt(sessionStorage.getItem('bharatPoints') || '0');
+    return parseInt(localStorage.getItem('bharatPoints') || '0');
 }
 
 function savePoints(points) {
-    sessionStorage.setItem('bharatPoints', points);
+    localStorage.setItem('bharatPoints', points);
     updatePointsDisplay();
 }
 
@@ -1123,7 +1123,7 @@ function showMapPopup(embedCode, name) {
                     iframe { width: 100%; height: 100vh; border: none; }
                     .back-button {
                         position: fixed;
-                        top: 15px;
+                        top: 70px;
                         left: 15px;
                         z-index: 1000;
                         background: rgba(0, 0, 0, 0.65);

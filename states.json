@@ -22,7 +22,7 @@
             { 
               "name": "Lal Bagh Palace", 
               "desc": "Grand 19th-century palace on the banks of Khan River.",
-              "img":"indore/images/lalbagh.jpg",
+              "img":"Indore/images/lalbagh.jpg",
               "vr_embed_code": "<iframe src=\"https://www.google.com/maps/embed?pb=!4v1758963204239!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VrYURaeWdF!2m2!1d22.7007388764764!2d75.84715274126395!3f194.79083215190397!4f0.21574413372469792!5f0.4000000000000002\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
             }
           ]
