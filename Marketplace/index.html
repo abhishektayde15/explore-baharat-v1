@@ -16,6 +16,14 @@
         <div class="container header-inner">
             <div class="logo"><a href="https://rajgour617.github.io/Explore-Bharat/">Explore<span class="accent">Bharat</span></a></div>
             <div class="user-actions">
+                <div class="toggle-switch">
+                    <span id="role-label-buyer">Buyer</span>
+                    <label class="switch">
+                        <input type="checkbox" id="user-role-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span id="role-label-seller">Seller</span>
+                </div>
                 <div id="guest-view">
                     <button class="btn-link" id="signin-btn-open">Sign In</button>
                     <button class="btn" id="signup-btn-open">Sign Up</button>
@@ -33,91 +41,99 @@
     </header>
 
     <main class="container">
-        <!-- Hero carousel -->
-        <section class="hero">
-            <div class="carousel" id="hero-carousel" tabindex="0" aria-roledescription="carousel">
-                <div class="slides">
-                    <div class="slide"
-                        style="background-image:url('images/gondart.jpg')"
-                        aria-hidden="false">
-                        <div class="hero-copy">
-                            <h1>Discover the <em>traditional</em><br> arts</h1>
-                            <div class="hero-cta">
-                                <a class="btn" href="#women">Shop Paintings</a>
-                                <a class="btn btn-outline" href="#men">Shop Pottery</a>
+        <div id="buyer-view">
+            <section class="hero">
+                <div class="carousel" id="hero-carousel" tabindex="0" aria-roledescription="carousel">
+                    <div class="slides">
+                        <div class="slide" style="background-image:url('images/gondart.jpg')" aria-hidden="false">
+                            <div class="hero-copy">
+                                <h1>Discover the <em>traditional</em><br> arts</h1>
+                                <div class="hero-cta">
+                                    <a class="btn" href="#women">Shop Paintings</a>
+                                    <a class="btn btn-outline" href="#men">Shop Pottery</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide" style="background-image:url('images/zardozi.jpg')" aria-hidden="true">
+                            <div class="hero-copy">
+                                <h1>Fresh drops every day</h1>
+                                <div class="hero-cta">
+                                    <a class="btn" href="#drops">See Drops</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide" style="background-image:url('images/blockprint.jpg')" aria-hidden="true">
+                            <div class="hero-copy">
+                                <h1>Local artisans &amp; crafts</h1>
+                                <div class="hero-cta">
+                                    <a class="btn" href="#artists">Support Artisans</a>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    <div class="slide"
-                        style="background-image:url('images/zardozi.jpg')"
-                        aria-hidden="true">
-                        <div class="hero-copy">
-                            <h1>Fresh drops every day</h1>
-                            <div class="hero-cta">
-                                <a class="btn" href="#drops">See Drops</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slide"
-                        style="background-image:url('images/blockprint.jpg')"
-                        aria-hidden="true">
-                        <div class="hero-copy">
-                            <h1>Local artisans &amp; crafts</h1>
-                            <div class="hero-cta">
-                                <a class="btn" href="#artists">Support Artisans</a>
-                            </div>
-                        </div>
+
+                    <button class="carousel-btn prev" aria-label="Previous slide">‹</button>
+                    <button class="carousel-btn next" aria-label="Next slide">›</button>
+                    <div class="dots" id="hero-dots" aria-hidden="false"></div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Trending <em>Now</em></h2>
+                <div class="product-row" id="trending-row">
+                    <button class="row-arrow left" aria-label="Scroll left">‹</button>
+                    <div class="row-track" id="trending-track" role="list"></div>
+                    <button class="row-arrow right" aria-label="Scroll right">›</button>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Today's <em>Drops</em></h2>
+                <div class="filters">
+                    <button class="chip active">Paintings</button>
+                    <button class="chip">Pottery</button>
+                    <div class="price-chips">
+                        <button class="chip">under $49</button>
+                        <button class="chip"> $50 - $149</button>
+                        <button class="chip"> $150 - $299</button>
                     </div>
                 </div>
 
-                <button class="carousel-btn prev" aria-label="Previous slide">‹</button>
-                <button class="carousel-btn next" aria-label="Next slide">›</button>
-                <div class="dots" id="hero-dots" aria-hidden="false"></div>
-            </div>
-        </section>
-
-        <!-- Trending Now -->
-        <section class="section">
-            <h2 class="section-title">Trending <em>Now</em></h2>
-            <div class="product-row" id="trending-row">
-                <button class="row-arrow left" aria-label="Scroll left">‹</button>
-                <div class="row-track" id="trending-track" role="list"></div>
-                <button class="row-arrow right" aria-label="Scroll right">›</button>
-            </div>
-        </section>
-
-        <!-- Today's Drops -->
-        <section class="section">
-            <h2 class="section-title">Today's <em>Drops</em></h2>
-            <div class="filters">
-                <button class="chip active">Paintings</button>
-                <button class="chip">Pottery</button>
-                <div class="price-chips">
-                    <button class="chip">under $49</button>
-                    <button class="chip"> $50 - $149</button>
-                    <button class="chip"> $150 - $299</button>
+                <div class="product-row" id="drops-row">
+                    <button class="row-arrow left" aria-label="Scroll left">‹</button>
+                    <div class="row-track" id="drops-track" role="list"></div>
+                    <button class="row-arrow right" aria-label="Scroll right">›</button>
                 </div>
-            </div>
+            </section>
+        </div>
 
-            <div class="product-row" id="drops-row">
-                <button class="row-arrow left" aria-label="Scroll left">‹</button>
-                <div class="row-track" id="drops-track" role="list"></div>
-                <button class="row-arrow right" aria-label="Scroll right">›</button>
-            </div>
-        </section>
+        <div id="seller-view" style="display: none;">
+            <section class="section">
+                <h2 class="section-title">Seller <em>Dashboard</em></h2>
+                <div class="seller-form-container">
+                    <h3>List a New Product</h3>
+                    <p>Fill out the details below to submit your product for approval.</p>
+                    <form id="product-listing-form" class="seller-form">
+                        <label>Product Name <input type="text" name="productName" required /></label>
+                        <label>Description <textarea name="description" rows="4" required></textarea></label>
+                        <label>Price ($) <input type="number" name="price" step="0.01" required /></label>
+                        <label>Image URL <input type="url" name="imageUrl" required /></label>
+                        <label>Bank Details (for payment) <input type="text" name="bankDetails" required /></label>
+                        <button type="submit" class="btn full">Submit for Approval</button>
+                    </form>
+                </div>
+            </section>
+        </div>
     </main>
 
-    <!-- Product Modal -->
     <div class="modal" id="product-modal" aria-hidden="true">
         <div class="modal-content" role="dialog" aria-modal="true">
             <button class="close" id="modal-close" aria-label="Close">✕</button>
             <div class="modal-body" id="modal-body">
-                <!-- dynamic -->
-            </div>
+                </div>
         </div>
     </div>
 
-    <!-- Sign In Modal -->
     <div class="modal" id="signin-modal" aria-hidden="true">
         <div class="modal-content auth-modal" role="dialog" aria-modal="true">
             <button class="close" id="signin-modal-close" aria-label="Close">✕</button>
@@ -131,7 +147,6 @@
         </div>
     </div>
 
-    <!-- Sign Up Modal -->
     <div class="modal" id="signup-modal" aria-hidden="true">
         <div class="modal-content auth-modal" role="dialog" aria-modal="true">
             <button class="close" id="signup-modal-close" aria-label="Close">✕</button>
@@ -146,20 +161,16 @@
         </div>
     </div>
 
-    <!-- Wishlist Drawer -->
     <aside class="cart-drawer" id="wishlist-drawer" aria-hidden="true">
-        <!-- Wishlist content will be injected by JS -->
-    </aside>
+        </aside>
 
-    <!-- Cart Drawer -->
     <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
         <div class="cart-header">
             <h3>Your Cart</h3>
             <button id="close-cart" aria-label="Close cart">✕</button>
         </div>
         <div class="cart-body" id="cart-body">
-            <!-- items injected here -->
-        </div>
+            </div>
         <div class="cart-footer">
             <div class="totals">
                 <div>Subtotal</div>
@@ -169,7 +180,6 @@
         </div>
     </aside>
 
-    <!-- Small checkout overlay -->
     <div class="checkout-overlay" id="checkout-overlay" aria-hidden="true">
         <div class="checkout-panel">
             <button class="close" id="close-checkout" aria-label="Close checkout">✕</button>
@@ -187,6 +197,10 @@
                     Address
                     <input type="text" name="address" required />
                 </label>
+                <label>
+                    Coupon Code (Optional)
+                    <input type="text" name="coupon" id="coupon-input" placeholder="Enter coupon code" />
+                </label>
                 <div class="checkout-actions">
                     <button type="submit" class="btn full">Place Order</button>
                 </div>
@@ -199,6 +213,7 @@
             <p>© Explore Bharat — Ekart</p>
         </div>
     </footer>
+    <div id="flash-message-container"></div>
 
     <script src="script.js" defer></script>
 </body>

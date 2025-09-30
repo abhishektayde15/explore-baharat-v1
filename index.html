@@ -9,16 +9,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="data/translations.js"></script>
-  <script src="script.js"></script>
-
-</head>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="brand">
       <div class="logo-mark"><img src="images/logo.jpg" alt="Logo" width="40"></div>
       <div class="brand-text">
-        <h3><a href=index.html style="color: inherit; text-decoration: none;"><strong>Explore Bharat</strong></a></h3>
+        <h3><a href="index.html" style="color: inherit; text-decoration: none;"><strong>Explore Bharat</strong></a></h3>
       </div>
     </div>
 
@@ -35,104 +33,108 @@
           aria-label="Search">
         <button id="langToggle" class="btn-small">EN/हिं</button>
       </div>
+      <div class="points-hub">
+        <button id="pointsBell" class="points-bell-button" aria-label="Show Points">
+          🔔 <span id="pointsCounter">0</span>
+        </button>
+      </div>
+
     </div>
   </header>
 
-  <!-- HERO -->
   <main>
     <section class="hero">
-      <video autoplay loop muted playsinline class="bg-video" aria-hidden="true" tabindex="-1">
-        <source src="images/bgvideo.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-      </video>
-      <div class="hero-overlay">
-        <div class="hero-left">
-          <h2><i>“Explore Bharat – Connecting the world with India’s timeless traditions”</i></h2>
-          <p class="lead">Explore culture through states or categories</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="state.html">🗺️ Explore by State</a>
-            <a class="btn btn-secondary" href="category.html">🎭 Explore by Category</a>
-          </div>
+  <video autoplay loop muted playsinline class="bg-video" aria-hidden="true" tabindex="-1">
+    <source src="images/bgvideo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="hero-overlay">
+    <div class="hero-content-centered" style="text-align: center;">
+      <h2 style="color: #fff; text-shadow: 2px 2px 4px rgba(0,0,0,0.6);"><i>“Explore Bharat – Connecting the world with India’s timeless traditions”</i></h2>
+      <p class="lead" style="color: #fff; font-weight: 500;">Explore culture through states or categories</p>
+     <div class="cta-row">
+  <a class="btn btn-primary" href="state.html">🗺️ Explore by State</a>
+  <a class="btn btn-secondary" href="category.html">🎭 Explore by Category</a>
+</div>
+<div class="quick-cards" style="justify-content: center; margin-top: 1rem;">
+  <div class="chip coming-soon">
+    <a href="Marketplace/index.html">🛒
+      Visit Artisan Marketplace</a>
+  </div>
+  <div class="chip coming-soon">
+    <a href="vr_tour.html" style="text-decoration: none; color: inherit;">
+      🔭 VR/AR Tour
+    </a>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
 
-          <div class="quick-cards">
-            <div class="chip coming-soon"><a href="Marketplace/index.html">🛒
-                Visit Artisan Marketplace</a></div>
-            <div class="chip coming-soon">🔭 VR/AR (coming soon)</div>
+    <section class="highlights-section" style="padding: 3rem 1.5rem;">
+      <h3 style="text-align:center; font-size: 2rem; color: var(--navy); margin-bottom: 24px;">Glimpses of India</h3>
+      <div class="carousel-wrapper" style="max-width: 900px; margin: 0 auto;">
+        <div class="carousel" role="region" aria-roledescription="carousel">
+          <button class="carousel-arrow left" data-dir="-1" aria-label="Previous">‹</button>
+          <div class="carousel-track">
+            <figure class="slide active">
+              <img src="images/UP/tajmahal.jpg" alt="Taj Mahal">
+              <figcaption>Taj Mahal — Agra, UP</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/Kerala/kathakali.jpg" alt="Kathakali">
+              <figcaption>Kathakali Dance — Kerala</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/Rajasthan/pushkar.avif" alt="Pushkar Camel Fair">
+              <figcaption>Pushkar Camel Fair — Rajasthan</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/maheshwar.jpg" alt="Maheshwar">
+              <figcaption>Devi Ahilya Fort — Maheshwar, MP</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/festival.jpg" alt="Festival">
+              <figcaption>Holi — UP, MP</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/MP/bhasmarti.jpg" alt="Food">
+              <figcaption>Bhasmarti — Madhya Pradesh</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/attire.jpg" alt="Attire">
+              <figcaption>Folk Attire — Maharashtra</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/spices.jpg" alt="Food">
+              <figcaption>Spices — Kerala</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/biryani.jpg" alt="Food">
+              <figcaption>Biryani — Hyderabad</figcaption>
+            </figure>
           </div>
-        </div>
-
-        <div class="hero-right">
-          <div class="carousel" role="region" aria-roledescription="carousel">
-            <button class="carousel-arrow left" data-dir="-1" aria-label="Previous">‹</button>
-            <div class="carousel-track">
-              <figure class="slide active">
-                <img src="images/UP/tajmahal.jpg" alt="Taj Mahal">
-                <figcaption>Taj Mahal — Agra, UP</figcaption>
-              </figure>
-              <figure class="slide">
-                <img src="images/Kerala/kathakali.jpg" alt="Kathakali">
-                <figcaption>Kathakali Dance — Kerala</figcaption>
-              </figure>
-              <figure class="slide">
-                <img src="images/Rajasthan/pushkar.avif" alt="Pushkar Camel Fair">
-                <figcaption>Pushkar Camel Fair — Rajasthan</figcaption>
-              </figure>
-              <figure class="slide">
-                <img src="images/maheshwar.jpg" alt="Maheshwar">
-                <figcaption>Devi Ahilya Fort — Maheshwar, MP</figcaption>
-              </figure>
-              <figure class="slide">
-                <img src="images/festival.jpg" alt="Festival">
-                <figcaption>Holi — UP, MP</figcaption>
-              </figure>
-              <figure class="slide">
-                <img src="images/MP/bhasmarti.jpg" alt="Food">
-                <figcaption>Bhasmarti — Madhya Pradesh</figcaption>
-              </figure>
-              <figure class="slide">
-                <img src="images/attire.jpg" alt="Attire">
-                <figcaption>Folk Attire — Maharashtra</figcaption>
-              </figure>
-              <figure class="slide">
-                <img src="images/spices.jpg" alt="Food">
-                <figcaption>Spices — Kerala</figcaption>
-              </figure>
-              <figure class="slide">
-                <img src="images/biryani.jpg" alt="Food">
-                <figcaption>Biryani — Hyderabad</figcaption>
-              </figure>
-            </div>
-            <button class="carousel-arrow right" data-dir="1" aria-label="Next">›</button>
-          </div>
+          <button class="carousel-arrow right" data-dir="1" aria-label="Next">›</button>
         </div>
       </div>
     </section>
 
-    <!-- MAIN CTA GRID -->
-    <section class="home-features">
-      <div class="feature-card maroon">
-        <h3>Explore by State</h3>
-        <p>Click a state to view cities, festivals, food, arts and crafts.</p>
-        <a href="state.html" class="btn-link">Browse states →</a>
-      </div>
-
-      <div class="feature-card maroon">
-        <h3>Explore by Category</h3>
-        <p>Festivals, Food, Music/Dance, Arts, Heritage, Languages.</p>
-        <a href="category.html" class="btn-link">Browse categories →</a>
+    <section class="featured-states" style="padding: 2rem 1.5rem; background-color: #fdfaf6; border-top: 1px solid #eee;">
+      <h2 style="text-align: center; margin-bottom: 20px; font-size: 2rem; color: var(--navy);">Explore Our States</h2>
+      <div id="statesGridHome" class="grid" style="max-width: 1200px; margin: 0 auto;">
+        </div>
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="state.html" class="btn btn-primary">View All States →</a>
       </div>
     </section>
 
-    <br>
-    <!-- References and Trivia -->
-    <section class="trivia-wrap">
+    <section class="trivia-wrap" style="padding: 2rem 1.5rem;">
       <div class="trivia-card" id="triviaCard">
         <h4>💡 Did you know?</h4>
         <p id="triviaText">India has 22 official languages and over 700 dialects.</p>
       </div>
     </section>
 
-    <!-- Footer Cards -->
     <footer>
       <section class="footer-cards-section">
         <div class="explore" id="Explore">
@@ -154,29 +156,27 @@
         <div class="soon" id="Soon">
           <h4>Coming Soon</h4>
           <ul>
-            <li><a href="#" target="_blank">🥽 VR/AR Tours</a></li>
-            <li><a href="#" target="_blank">🤖 AI Recommendations</a></li>
+            <li><a href="vr_tour.html" target="_blank">🥽 VR/AR Tours</a></li>
+            <li><a href="AI Chatbot/index.html" target="_blank">🤖 AI Recommendations</a></li>
           </ul>
         </div>
       </section>
+    </footer>
+
   </main>
 
-  <!-- Modal for general dynamic popups -->
   <div id="modal" class="modal" aria-hidden="true">
     <div class="modal-content" role="dialog" aria-modal="true">
       <button class="modal-close" id="modalClose">✕</button>
       <div id="modalBody"></div>
     </div>
   </div>
-  </footer>
-  <!-- AI Chat Button -->
+  
   <a href="AI Chatbot/index.html" class="ai-chat-button" aria-label="Open AI Chat">
     <img src="images/ai.jpg" alt="AI Chatbot">
   </a>
 
   <script src="script.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
+  </body>
 
 </html>

@@ -1,6 +1,7 @@
+// script.js (REPLACE ALL EXISTING CODE WITH THIS)
 (() => {
   // Replace or extend this object, or create states.json with the same structure and the script will fetch it.
-  const DATA = {
+  window.DATA= {
     states: [
       {
         id: "Madhya Pradesh",
@@ -9,8 +10,51 @@
         intro: "Madhya Pradesh — the heart of India; home to ancient caves, wildlife and tribal arts.",
         intro_hi: "मध्य प्रदेश — अपने मंदिरों और राष्ट्रीय उद्यानों के लिए जाना जाता है।",
         cities: [
-          { name: "Indore", img: "images/MP/rajwada.jpg", desc: "Cleanest City of India", link: "Indore/index.html" },
-          { name: "Ujjain", img: "images/MP/ujjain.jpg", desc: "Famous for Mahakaleshwar Temple", link: "Ujjain/index.html" },
+          { name: "Indore", img: "images/MP/rajwada.jpg", desc: "Cleanest City of India", link: "Indore/index.html",
+            map_embed_code:`<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d84489.30308035825!2d75.86384989999999!3d22.723972749999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2z4KSH4KSo4KWN4KSm4KWM4KSwLCDgpK7gpKfgpY3gpK8g4KSq4KWN4KSw4KSm4KWH4KS2!5e1!3m2!1shi!2sin!4v1758986135879!5m2!1shi!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`,
+            attractions: [
+    {
+      name: "Rajwada Palace",
+      desc: "Historic palace in the city center.",
+      vr_embed_code: '<iframe src="https://www.google.com/maps/embed?pb=!4v1758979185645!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VrYURaeWdF!2m2!1d22.7007388764764!2d75.84715274126395!3f139.52315!4f14.718969999999999!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'
+    },
+    {
+      name: "Lal Bagh Palace",
+      desc: "Grand 19th-century palace on the banks of Khan River.",
+      img:"indore/images/lalbagh.jpg",
+     "vr_embed_code": `<iframe src="https://www.google.com/maps/embed?pb=!4v1758963204239!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VrYURaeWdF!2m2!1d22.7007388764764!2d75.84715274126395!3f194.79083215190397!4f0.21574413372469792!5f0.4000000000000002" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
+    },
+   {
+     name: "Anpuran temple",
+     desc:"Temple",
+     img:"indore/images/annapurna.jpg",
+     vr_embed_code:`<iframe src="https://www.google.com/maps/embed?pb=!4v1758979775837!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRFZtNEtsWlE.!2m2!1d22.69016207370078!2d75.83775543967256!3f260!4f0!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
+
+   },
+   {
+     name: "Khajrana Ganesh Temple",
+     desc:"Temple",
+     img:"indore/images/khajrana.jpg",
+     vr_embed_code:`<iframe src="https://www.google.com/maps/embed?pb=!4v1758980273377!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRHVfcm1jN3dF!2m2!1d22.73114779109273!2d75.90824307795309!3f280!4f0!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
+
+
+   },
+  ]
+           },
+          { name: "Ujjain", img: "images/MP/ujjain.jpg", desc: "Famous for Mahakaleshwar Temple", link: "Ujjain/index.html",
+            map_embed_code:`<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d42105.96120230388!2d75.79722045!3d23.16899865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39637469de00ff23%3A0x7f82abdf7899d412!2z4KSJ4KSc4KWN4KSc4KWI4KSoLCDgpK7gpKfgpY3gpK8g4KSq4KWN4KSw4KSm4KWH4KS2!5e1!3m2!1shi!2sin!4v1759002738764!5m2!1shi!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`,
+             attractions: [
+              {
+                name: "Mahakaleshwar Jyotirlinga",
+               desc:" One of the twelve Jyotirlingas, Mahakaleshwar is a sacred temple dedicated to Lord Shiva.",
+               img:"Ujjain/images/mahakaleshwar.jpg",
+              vr_embed_code:`<iframe src="https://www.google.com/maps/embed?pb=!4v1758980735716!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRDY2YWpaTVE.!2m2!1d23.18308777624259!2d75.76813760427645!3f239.32487073946626!4f3.9538514572167998!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
+
+
+              },
+             ]
+           },
+
           { name: "Khajuraho", img: "images/MP/khajuraho.jpg", desc: "Famous for its UNESCO-listed temples", link: "Khajuraho/index.html" },
           { name: "Sanchi", img: "images/MP/sanchi.jpg", desc: "Buddhist stupas and ancient heritage", link: "Sanchi/index.html" },
           { name: "Sehore", img: "images/MP/sehore.jpg", desc: "Famous for Sharbati Wheat", link: "Sehore/index.html" },
@@ -34,7 +78,14 @@
           { name: "Matki Dance", img: "images/MP/matki.jpg", desc: "Traditional dance with pots on head." }
         ],
         crafts: [
-          { name: "Pithora Paintings", img: "images/MP/pithora.jpg", desc: "Ritual paintings by tribal artists." },
+          {
+            name: "Pithora Paintings",
+            img: "images/MP/pithora.jpg",
+            desc: "Ritual paintings by tribal artists.",
+            artisans: [
+                { name: "Smt. Bhuri Bai", story: "A renowned Bhil artist who has been preserving this ancient art form for decades.", product_link: "Marketplace/index.html" }
+            ]
+          },
           { name: "Bhitti Chitra", img: "images/MP/bhitti.jpg", desc: "Traditional handicrafts of Madhya Pradesh." }
         ],
         categories: ["Festivals", "Food", "Dance & Music", "Arts & Crafts"]
@@ -47,7 +98,12 @@
         intro_hi: "उत्तर प्रदेश — मुगल स्मारकों, शास्त्रीय संगीत और रंगीन मेलों की भूमि।",
         cities: [
           { name: "Lucknow", img: "images/UP/lucknow.jpg", desc: "Capital city known for its heritage." },
-          { name: "Agra", img: "images/UP/tajmahal.jpg", desc: "Taj Mahal and Mughal history." },
+          { name: "Agra",
+             img: "images/UP/tajmahal.jpg",
+              desc: "Taj Mahal and Mughal history.",
+             link: "Agra/index.html",
+             vr_embed_code: '<iframe src="https://www.google.com/maps/embed?pb=!4v1758960834211!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ2swT185LWdF!2m2!1d27.17323980938655!2d78.04214660138477!3f352.45119996156996!4f0.3755578837235021!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'
+            },
           { name: "Varanasi", img: "images/UP/varanasi.jpg", desc: "One of the world’s oldest living cities." }
         ],
         festivals: [
@@ -63,7 +119,14 @@
           { name: "Thumri & Dadra", img: "images/UP/thumri.jpg", desc: "Classical vocal forms from Awadh." }
         ],
         crafts: [
-          { name: "Zardozi Embroidery", img: "images/UP/zardozi.jpg", desc: "Luxurious metal-thread embroidery." }
+          {
+            name: "Zardozi Embroidery",
+            img: "images/UP/zardozi.jpg",
+            desc: "Luxurious metal-thread embroidery.",
+            artisans: [
+                { name: "Shri Kaleem Ahmed", story: "A master craftsman carrying forward the legacy of Zardozi from Lucknow.", product_link: "Marketplace/index.html" }
+            ]
+          }
         ],
         categories: ["Festivals", "Food", "Dance & Music", "Arts & Crafts"]
       },
@@ -124,36 +187,65 @@
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
 
-  function createCard(item, type) {
+function createCard(item, type) {
     const div = document.createElement("article");
     div.className = "card";
+    div.dataset.itemName = item.name; // For point tracking
+
     let cardContent = `
       <img src="${item.img || 'images/placeholder.jpg'}" alt="${item.name}">
       <h4>${item.name}</h4>
       <p>${item.desc || ''}</p>
-      <div style="margin-top:auto;">
+      <div style="margin-top:auto; display: flex; gap: 8px; align-items: center;">
     `;
-    if (type === "City" || type === "Cities & Attractions") {
-      // Only show view link to city html page
-      if (item.link) {
-        cardContent += `<a href="${item.link}" class="btn btn-primary" style="float:left; margin-top:8px;">Explore</a>`;
-      }
-    } else {
-      // Show view button for modal as before
-      cardContent += `<button class="btn btn-link view-detail" data-type="${type}" data-name="${item.name}">View</button>`;
-      if (item.link) {
-        cardContent += `<a href="${item.link}" class="btn btn-primary" style="float:right; margin-top:8px;">Explore</a>`;
-      }
+
+    if ((type === "City" || type === "Cities & Attractions") && item.link) {
+        cardContent += `<a href="${item.link}" class="btn btn-primary city-explore-btn">Explore</a>`;
     }
+
+    if ((type === "City" || type === "Cities & Attractions") && item.map_embed_code) {
+        cardContent += `<button
+                          class="btn btn-secondary view-map-button city-explore-btn"
+                          data-map-name="${item.name}">
+                          View Location
+                        </button>`;
+    }
+
+    if ((type === "City" || type === "Cities & Attractions") && item.vr_embed_code) {
+        const sanitizedVREmbedCode = item.vr_embed_code.replace(/"/g, "'");
+        cardContent += `<button
+                          class="btn btn-secondary vr-button city-explore-btn"
+                          data-vr-embed-code='${sanitizedVREmbedCode}'>
+                          🥽 360° View
+                        </button>`;
+    }
+    if ((type === "Art/Craft" || type === "Arts & Crafts") && item.artisans && item.artisans.length > 0) {
+        cardContent += `<button
+                      class="btn btn-secondary view-artisan-button"
+                      style="background-color: #2a9d8f;">
+                      Meet the Artisan
+                    </button>`;
+    }
+    if (!(type === "City" || type === "Cities & Attractions")) {
+        cardContent += `<button class="btn btn-link view-detail" data-type="${type}" data-name="${item.name}">View</button>`;
+    }
+
     cardContent += `</div>`;
     div.innerHTML = cardContent;
+
+    if (item.map_embed_code) {
+        const mapButton = div.querySelector(".view-map-button");
+        if (mapButton) {
+            mapButton._mapEmbedCode = item.map_embed_code;
+        }
+    }
+
     div._meta = { item, type };
     return div;
-  }
-
+}
   function createStateCard(state) {
     const div = document.createElement("article");
-    div.className = "card state-card"; // Add a specific class for styling/selection
+    div.className = "card state-card";
     div.dataset.stateId = state.id;
     div.setAttribute('role', 'button');
     div.setAttribute('tabindex', '0');
@@ -164,9 +256,22 @@
       <p>${state.intro.split('—')[1]?.trim() || state.intro}</p>
     `;
 
-    div.addEventListener('click', () => selectState(state.id));
+    const isIndexPage = window.location.pathname.endsWith('/') || window.location.pathname.endsWith('index.html');
+
+    const action = () => {
+        if (isIndexPage) {
+            window.location.href = `state.html?state=${encodeURIComponent(state.id)}`;
+        } else {
+            selectState(state.id);
+        }
+    };
+
+    div.addEventListener('click', action);
     div.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') selectState(state.id);
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        action();
+      }
     });
     return div;
   }
@@ -174,7 +279,7 @@
     const modal = $("#modal");
     const body = $("#modalBody");
     if (!modal || !body) return;
-    body.innerHTML = `<h3>${title}</h3><div>${htmlContent}</div>`;
+    body.innerHTML = `<h3>${title}</h3><div class="modal-inner-content">${htmlContent}</div>`;
     modal.classList.add("show");
     modal.setAttribute("aria-hidden", "false");
   }
@@ -185,15 +290,70 @@
     modal.classList.remove("show");
     modal.setAttribute("aria-hidden", "true");
   }
+   window.showNotification = function(message, type = 'success') {
+    const notification = document.createElement('div');
+    notification.className = `toast-notification ${type}`; // 'success' or 'warning'
+    notification.textContent = message;
+    document.body.appendChild(notification);
+    setTimeout(() => notification.classList.add('show'), 100);
+    setTimeout(() => {
+        notification.classList.remove('show');
+        setTimeout(() => document.body.removeChild(notification), 500);
+    }, 5000);
+  }
+
+   window.showPointsModal = function() {
+    const currentPoints = getPoints();
+    const modalHTML = `
+        <div style="text-align: center;">
+            <h2 style="font-size: 2.5rem; color: var(--saffron);">${currentPoints} Points</h2>
+            <p>You earn points by exploring India's rich culture!</p>
+            <p><strong>Redeem your points for exclusive discount coupons on our Artisan Marketplace.</strong></p><br>
+            <div style="display: flex; gap: 10px; justify-content: center;">
+                 <button id="earnMoreBtn" class="btn btn-secondary">Take a Quiz!</button>
+                 <button id="redeemBtn" class="btn btn-primary">Redeem for Coupon</button>
+            </div>
+        </div>`;
+    showModal('My Cultural Points', modalHTML);
+
+    $("#earnMoreBtn").addEventListener('click', () => { window.location.href = 'quiz.html'; });
+    $("#redeemBtn").addEventListener('click', () => {
+        if (getPoints() < 5) {
+            showNotification("You need at least 5 points to redeem a coupon.", "warning");
+            return;
+        }
+
+        const couponCode = `BHARAT${Math.floor(Math.random() * 1000)}`;
+        const discounts = [5, 8, 10];
+        const randomDiscount = discounts[Math.floor(Math.random() * discounts.length)];
+
+        localStorage.setItem('userCoupon', JSON.stringify({ code: couponCode, discount: randomDiscount }));
+        savePoints(getPoints() - 5);
+        closeModal();
+
+        const couponModalHTML = `
+            <div class="coupon-modal-content">
+                <h3>Congratulations!</h3>
+                <p>Here is your unique coupon for a <strong>${randomDiscount}% discount!</strong></p>
+                <div class="coupon-code-display" id="couponCodeText">${couponCode}</div>
+                <button class="copy-coupon-btn" id="copyCouponBtn">Copy Code</button>
+                 <p style="font-size: 0.8rem; margin-top: 1rem;">You will now be redirected to the Marketplace.</p>
+            </div>`;
+
+        showModal('Your Coupon is Ready!', couponModalHTML);
+
+        setTimeout(() => {
+            window.location.href = 'Marketplace/index.html';
+        }, 4000); // Redirect after 4 seconds
+    });
+  }
 
   // ---------- RENDERING ----------
   function populateStateDropdown(states) {
     const selects = Array.from(document.querySelectorAll("#stateFilter, #stateDropdown"));
     selects.forEach(sel => {
-      // remove existing except the first
       const existing = Array.from(sel.querySelectorAll("option[data-generated]"));
       existing.forEach(o => o.remove());
-
       states.forEach(s => {
         const opt = document.createElement("option");
         opt.value = s.id;
@@ -205,13 +365,11 @@
   }
 
   function populateCategoryDropdown(states) {
-    // Collect unique categories across DATA
     const catSet = new Set();
     states.forEach(s => (s.categories || []).forEach(c => catSet.add(c)));
     const categories = Array.from(catSet).sort();
     const sel = document.querySelector("#categoryFilter, #categoryDropdown");
     if (!sel) return;
-    // remove previously added
     Array.from(sel.querySelectorAll("option[data-generated-cat]")).forEach(o => o.remove());
     categories.forEach(c => {
       const opt = document.createElement("option");
@@ -234,9 +392,7 @@
 
   function renderStatePage(stateId) {
     if (!stateId) {
-      // If no state is selected, show the main grid and hide details
       document.body.classList.remove('state-selected');
-      // Reset dropdown to placeholder
       const stateSelect = $("#stateFilter");
       if (stateSelect) stateSelect.value = "";
       return;
@@ -244,7 +400,17 @@
     const state = DATA.states.find(s => s.id === stateId);
     if (!state) return;
 
-    // Banner
+    localStorage.setItem('lastVisitedState', state.id);
+
+    const visitedStates = JSON.parse(sessionStorage.getItem('visitedStates') || '{}');
+    if (!visitedStates[stateId]) {
+        setTimeout(() => {
+             addPoints(1, `+1 Point for visiting ${stateId}!`);
+        }, 1000);
+        visitedStates[stateId] = true;
+        sessionStorage.setItem('visitedStates', JSON.stringify(visitedStates));
+    }
+
     const banner = $("#stateBanner");
     if (banner) {
         banner.innerHTML = `
@@ -258,13 +424,6 @@
       `;
     }
 
-    // Intro section
-    const intro = $("#stateIntro");
-    if (intro) {
-      intro.innerHTML = `<p>${state.intro}</p>`;
-    }
-
-    // Populate grids
     const grids = [
       { key: "cities", id: "citiesGrid", type: "City" },
       { key: "festivals", id: "festivalsGrid", type: "Festival" },
@@ -288,22 +447,19 @@
       });
     });
 
-    // Show the detail view
     document.body.classList.add('state-selected');
-  }
+    setupVRViewButtons();
+}
 
   function renderCategoryGrid() {
-    // If category page exists, populate cards grouped by category
     const grid = $("#categoryGrid");
     if (!grid) return;
     grid.innerHTML = "";
-    // Flatten items by category across states
-    const map = {}; // category -> array of { state, item, type }
+    const map = {};
     DATA.states.forEach(st => {
       (["festivals", "food", "danceMusic", "crafts", "cities"]).forEach(key => {
         const items = st[key] || [];
         items.forEach(it => {
-          // map categories for simple grouping
           const category =
             key === "festivals" ? "Festivals" :
             key === "food" ? "Food" :
@@ -324,7 +480,6 @@
       const innerGrid = section.querySelector(".grid");
       map[cat].slice(0, 9).forEach(entry => {
         const card = createCard(Object.assign({}, entry.item, { img: entry.item.img }), cat);
-        // small caption showing state
         const caption = document.createElement("div");
         caption.style.fontSize = "0.8rem";
         caption.style.color = "#4b5563";
@@ -338,30 +493,39 @@
 
   function selectState(stateId) {
     const stateSelect = $("#stateFilter");
-    if (stateSelect) stateSelect.value = stateId;
+    if (stateSelect) {
+        stateSelect.value = stateId;
+    }
     renderStatePage(stateId);
   }
 
   // ---------- EVENT BINDINGS ----------
   function bindEvents() {
-    // state selection(s)
+    // Fix for hero section buttons not working
+    const heroButtons = document.querySelectorAll('.cta-row a, .quick-cards a');
+    heroButtons.forEach(button => {
+        button.addEventListener('click', function(event) {
+            event.preventDefault(); // Stop the default link behavior
+            const href = this.getAttribute('href');
+            if (href && href !== '#') {
+                window.location.href = href; // Manually navigate to the link
+            }
+        });
+    });
+
     const stateSelects = Array.from(document.querySelectorAll("#stateFilter, #stateDropdown"));
     stateSelects.forEach(sel => {
       sel.addEventListener("change", e => {
         const val = e.target.value;
-        // when change on state page, render state
         if (location.pathname.endsWith("state.html") || location.pathname.endsWith("/state.html") || document.getElementById("stateBanner")) {
           renderStatePage(val);
         }
-        // also allow search/filters in category page
         if (document.getElementById("categoryGrid")) {
-          // simple filtering: re-render category grid to show only items from selected state
           filterCategoryGrid(val, $("#categoryFilter") ? $("#categoryFilter").value : "");
         }
       });
     });
 
-    // category filter change
     const catSel = $("#categoryFilter") || $("#categoryDropdown");
     if (catSel) {
       catSel.addEventListener("change", () => {
@@ -370,12 +534,10 @@
       });
     }
 
-    // global search
     const globalSearch = $("#globalSearch");
     if (globalSearch) {
       globalSearch.addEventListener("input", (e) => {
         const q = e.target.value.trim().toLowerCase();
-        // if on state page, search within content
         if (document.getElementById("stateBanner")) {
           searchWithinState(q);
         } else if (document.getElementById("categoryGrid")) {
@@ -384,7 +546,6 @@
       });
     }
 
-    // modal close
     const modalClose = $("#modalClose");
     if (modalClose) modalClose.addEventListener("click", closeModal);
     const modal = $("#modal");
@@ -392,49 +553,114 @@
       if (evt.target === modal) closeModal();
     });
 
-    // Back to states button
     const backBtn = $("#backToStates");
     if (backBtn) {
       backBtn.addEventListener("click", () => renderStatePage(null));
     }
 
-    // delegate card view buttons
     document.body.addEventListener("click", (e) => {
+        const cityBtn = e.target.closest(".city-explore-btn");
+        if (cityBtn) {
+            const card = cityBtn.closest(".card");
+            if(card) {
+                const itemName = card.dataset.itemName;
+                const visitedCities = JSON.parse(sessionStorage.getItem('visitedCities') || '{}');
+                if (!visitedCities[itemName]) {
+                    addPoints(1, `+1 point for exploring ${itemName}!`);
+                    visitedCities[itemName] = true;
+                    sessionStorage.setItem('visitedCities', JSON.stringify(visitedCities));
+                }
+            }
+        }
+
+        if (e.target.id === 'copyCouponBtn') {
+            const couponText = $('#couponCodeText').textContent;
+            navigator.clipboard.writeText(couponText).then(() => {
+                e.target.textContent = 'Copied!';
+                setTimeout(() => { e.target.textContent = 'Copy Code'; }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy: ', err);
+            });
+        }
+
+
       const btn = e.target.closest(".view-detail");
-      if (!btn) return;
-      // find nearest card and metadata
-      const card = btn.closest(".card");
-      const meta = card && card._meta ? card._meta : null;
-      const name = btn.dataset.name;
-      const type = btn.dataset.type;
-      // find item by name across DATA
-      let found = null;
-      DATA.states.forEach(s => {
-        ["cities", "festivals", "food", "danceMusic", "crafts"].forEach(k => {
-          (s[k] || []).forEach(it => {
-            if (it.name === name) found = { item: it, state: s.id, key: k };
+      if (btn) {
+        const card = btn.closest(".card");
+        if (card) {
+            const itemName = card.dataset.itemName;
+            // Check if on category page to award points for viewing an item
+            if (window.location.pathname.includes('category.html')) {
+                const viewedCategoryItems = JSON.parse(sessionStorage.getItem('viewedCategoryItems') || '{}');
+                if (!viewedCategoryItems[itemName]) {
+                    addPoints(1, `+1 point for discovering ${itemName}!`);
+                    viewedCategoryItems[itemName] = true;
+                    sessionStorage.setItem('viewedCategoryItems', JSON.stringify(viewedCategoryItems));
+                }
+            }
+        }
+
+        const meta = card && card._meta ? card._meta : null;
+        const name = btn.dataset.name;
+        let found = null;
+        DATA.states.forEach(s => {
+          ["cities", "festivals", "food", "danceMusic", "crafts"].forEach(k => {
+            (s[k] || []).forEach(it => {
+              if (it.name === name) found = { item: it, state: s.id, key: k };
+            });
           });
         });
-      });
-      if (!found && meta) {
-        found = { item: meta.item, state: null, key: meta.type };
+        if (!found && meta) {
+          found = { item: meta.item, state: null, key: meta.type };
+        }
+        if (found) {
+          const html = `
+            <img src="${found.item.img || 'images/placeholder.jpg'}" alt="${found.item.name}" style="width:100%;max-height:260px;object-fit:cover;border-radius:8px">
+            <p style="margin-top:10px">${found.item.desc || ""}</p>
+            ${found.state ? `<p><strong>State:</strong> ${found.state}</p>` : ""}
+          `;
+          showModal(found.item.name, html);
+        } else {
+          showModal(name || "Details", "<p>No further details available.</p>");
+        }
+        return;
       }
-      if (found) {
-        const html = `
-          <img src="${found.item.img || 'images/placeholder.jpg'}" alt="${found.item.name}" style="width:100%;max-height:260px;object-fit:cover;border-radius:8px">
-          <p style="margin-top:10px">${found.item.desc || ""}</p>
-          ${found.state ? `<p><strong>State:</strong> ${found.state}</p>` : ""}
-        `;
-        showModal(found.item.name, html);
-      } else {
-        showModal(name || "Details", "<p>No further details available.</p>");
+
+      const mapBtn = e.target.closest(".view-map-button");
+      if (mapBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        const embedCode = mapBtn._mapEmbedCode;
+        const mapName = mapBtn.getAttribute('data-map-name');
+        if (embedCode && mapName) {
+            showMapPopup(embedCode, mapName);
+        } else {
+            console.error("Map data missing on button:", mapBtn);
+        }
+        return;
+      }
+
+      const artisanBtn = e.target.closest(".view-artisan-button");
+      if (artisanBtn) {
+          const card = artisanBtn.closest(".card");
+          const item = card._meta.item;
+          if (item.artisans && item.artisans.length > 0) {
+              const artisan = item.artisans[0];
+              const modalHTML = `
+                  <h3>${artisan.name}</h3>
+                  <p style="font-style: italic;">"${artisan.story}"</p>
+                  <br>
+                  <a href="${artisan.product_link}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Support ${artisan.name}</a>
+              `;
+              showModal(`Artisan behind ${item.name}`, modalHTML);
+          }
       }
     });
   }
 
+
   // ---------- SEARCH / FILTER helpers ----------
   function filterCategoryGrid(stateName, categoryName) {
-    // rebuild grid with filter criteria
     const grid = $("#categoryGrid");
     if (!grid) return;
     grid.innerHTML = "";
@@ -459,7 +685,6 @@
       grid.innerHTML = `<div class="placeholder">No items match your filter.</div>`;
       return;
     }
-    // group by category
     const grouped = entries.reduce((acc, e) => {
       acc[e.category] = acc[e.category] || [];
       acc[e.category].push(e);
@@ -485,14 +710,12 @@
   }
 
   function searchWithinState(query) {
-    // Display only cards which match query in current state page
     const stateSelect = document.querySelector("#stateFilter");
     if (!stateSelect) return;
     const stateId = stateSelect.value;
     if (!stateId) return;
     const state = DATA.states.find(s => s.id === stateId);
     if (!state) return;
-    // simple filter: render only items whose name/desc contains query
     const matches = (list) => (list || []).filter(it => {
       return String(it.name + (it.desc || "")).toLowerCase().includes(query);
     });
@@ -514,12 +737,10 @@
   }
 
   function searchCategoryGrid(q) {
-    // simple full-text filter across category grid
     const grid = $("#categoryGrid");
     if (!grid) return;
     const lower = q.trim().toLowerCase();
     if (!lower) return renderCategoryGrid();
-    // gather matches
     const entries = [];
     DATA.states.forEach(st => {
       (["cities", "festivals", "food", "danceMusic", "crafts"]).forEach(k => {
@@ -541,7 +762,6 @@
       return;
     }
     grid.innerHTML = "";
-    // show grouped
     const grouped = entries.reduce((acc, e) => {
       acc[e.category] = acc[e.category] || [];
       acc[e.category].push(e);
@@ -565,53 +785,226 @@
       grid.appendChild(section);
     });
   }
+  // Ye function script.js ke end mein add karein
+function renderHomeStatesGrid(states) {
+    const grid = document.getElementById("statesGridHome");
+    if (!grid) return;
+    grid.innerHTML = "";
+    // Sirf pehle 4 states dikhayein
+    states.slice(0, 4).forEach(state => {
+      // createStateCard function pehle se aapke code mein hai, use reuse karein
+      const card = createStateCard(state);
+      grid.appendChild(card);
+    });
+}
+
+
 
   //---------- INITIALIZATION ----------
   function init() {
-    // attempt to fetch external states.json (optional) - fallback to embedded DATA
     fetch("states.json").then(r => {
       if (!r.ok) throw new Error("no external json");
       return r.json();
     }).then(json => {
       if (json && Array.isArray(json.states)) {
-        // merge or replace
         DATA.states = json.states;
       }
     }).catch(() => {
-      // silent fallback to embedded DATA
     }).finally(() => {
-      // populate dropdowns & categories
       populateStateDropdown(DATA.states);
       populateCategoryDropdown(DATA.states);
       renderStatesGrid(DATA.states);
-      // if on state page and a default is selected, render it
-      const pageStateSelect = document.querySelector("#stateFilter");
-      if (pageStateSelect && pageStateSelect.value) {
-        renderStatePage(pageStateSelect.value);
+      renderHomeStatesGrid(DATA.states);
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const stateFromUrl = urlParams.get('state');
+
+      if (stateFromUrl) {
+          const pageStateSelect = document.querySelector("#stateFilter");
+          if (pageStateSelect) {
+              pageStateSelect.value = stateFromUrl;
+              renderStatePage(stateFromUrl);
+          }
       } else {
-        // if only one of the selects has a non-empty value, render that (helpful during navigation)
-        const val = pageStateSelect ? pageStateSelect.value : "";
-        if (val) renderStatePage(val);
+        const pageStateSelect = document.querySelector("#stateFilter");
+        if (pageStateSelect && pageStateSelect.value) {
+          renderStatePage(pageStateSelect.value);
+        } else {
+          const val = pageStateSelect ? pageStateSelect.value : "";
+          if (val) renderStatePage(val);
+        }
       }
       renderCategoryGrid();
       bindEvents();
     });
   }
 
-  // run on DOM ready
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else {
     init();
   }
 
-  // expose some helpers (optional)
   window.CULTURE_DATA = DATA;
   window.renderStatePage = renderStatePage;
+
+// ===============================================
+// ## GAMIFICATION & POINTS SYSTEM (FINAL VERSION) ##
+// ===============================================
+
+document.addEventListener('DOMContentLoaded', () => {
+    updatePointsDisplay();
+    const pointsBell = document.getElementById('pointsBell');
+    if(pointsBell) {
+        pointsBell.addEventListener('click', showPointsModal);
+    }
+});
+
+function getPoints() {
+    return parseInt(sessionStorage.getItem('bharatPoints') || '0');
+}
+
+function savePoints(points) {
+    sessionStorage.setItem('bharatPoints', points);
+    updatePointsDisplay();
+}
+
+window.addPoints = function(amount, message) {
+    let currentPoints = getPoints();
+    currentPoints += amount;
+    savePoints(currentPoints);
+    if (window.showNotification) {
+        window.showNotification(message, 'success');
+    }
+}
+
+function updatePointsDisplay() {
+    const pointsCounter = document.getElementById('pointsCounter');
+    if (pointsCounter) {
+        pointsCounter.textContent = getPoints();
+    }
+}
+
+const originalRenderStatePage = window.renderStatePage;
+window.renderStatePage = function(stateId) {
+    if (stateId) {
+        const stamps = JSON.parse(sessionStorage.getItem('culturalPassport') || '{}');
+        if (!stamps[stateId]) {
+             addPoints(1, 'Stamp Collected! You earned 1 point for visiting a new state!');
+             stamps[stateId] = true;
+             sessionStorage.setItem('culturalPassport', JSON.stringify(stamps));
+        }
+    }
+    if(originalRenderStatePage) {
+       originalRenderStatePage.apply(this, arguments);
+    }
+};
+
+
 })();
 
+function setupVRViewButtons() {
+    document.querySelectorAll('.vr-button').forEach(button => {
+        button.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const embedCode = e.currentTarget.getAttribute('data-vr-embed-code');
+            if (embedCode) {
+                localStorage.setItem('currentVREmbed', embedCode);
+                window.location.href = `vr_viewer.html`;
+            } else {
+                alert('360° view is currently not available for this location.');
+            }
+        });
+    });
+}
+ function getVREnabledCities() {
+    const vrCities = [];
+    if (!window.DATA || !window.DATA.states) return [];
+    window.DATA.states.forEach(state => {
+        if (state.cities) {
+            state.cities.forEach(city => {
+                if (city.vr_embed_code) {
+                    vrCities.push({
+                        name: city.name,
+                        desc: city.desc,
+                        img: city.img,
+                        vr_embed_code: city.vr_embed_code,
+                        stateId: state.id,
+                        isAttraction: false
+                    });
+                }
+                if (city.attractions && Array.isArray(city.attractions)) {
+                    city.attractions.forEach(attraction => {
+                        if (attraction.vr_embed_code) {
+                            vrCities.push({
+                                name: attraction.name,
+                                desc: attraction.desc,
+                                img: attraction.img || city.img,
+                                vr_embed_code: attraction.vr_embed_code,
+                                stateId: state.id,
+                                parentCity: city.name,
+                                isAttraction: true
+                            });
+                        }
+                    });
+                }
+            });
+        }
+    });
+    return vrCities;
+}
 
-
+function renderVRCities(cities) {
+    const grid = document.getElementById('vrCitiesGrid');
+    if (!grid) return;
+    grid.innerHTML = '';
+    if (cities.length === 0) {
+        grid.innerHTML = '<p style="grid-column: 1 / -1; text-align: center;">No 360° tours found for this selection.</p>';
+        return;
+    }
+    cities.forEach(city => {
+        const cardHTML = `
+            <article class="card">
+                <img src="${city.img || 'images/placeholder.jpg'}" alt="${city.name}">
+                <h4>${city.name} (${city.stateId})</h4>
+                <p>${city.desc || '360° Virtual Tour Available'}</p>
+                <div style="margin-top:auto;">
+                    <button class="vr-button" data-vr-embed-code='${city.vr_embed_code}'>🥽 View 360°</button>
+                    ${city.link ? `<a href="${city.link}" class="btn btn-primary" style="float:right; margin-top:8px;">Explore</a>` : ''}
+                </div>
+            </article>
+        `;
+        grid.innerHTML += cardHTML;
+    });
+    setupVRViewButtons();
+}
+function initVRTourPage() {
+    const stateFilter = document.getElementById('stateFilter');
+    if (!stateFilter) return;
+    const allVRCities = getVREnabledCities();
+    const uniqueStates = [...new Set(allVRCities.map(city => city.stateId))];
+    uniqueStates.forEach(stateId => {
+        const option = document.createElement('option');
+        option.value = stateId;
+        option.textContent = stateId;
+        stateFilter.appendChild(option);
+    });
+    renderVRCities(allVRCities);
+    stateFilter.addEventListener('change', (e) => {
+        const selectedState = e.target.value;
+        let filteredCities = allVRCities;
+        if (selectedState) {
+            filteredCities = allVRCities.filter(city => city.stateId === selectedState);
+        }
+        renderVRCities(filteredCities);
+    });
+}
+document.addEventListener('DOMContentLoaded', () => {
+    if (window.location.pathname.endsWith('vr_tour.html')) {
+        initVRTourPage();
+    }
+});
 function initSearch() {
     qsa("#globalSearch").forEach(inp => {
       if(!inp) return;
@@ -619,10 +1012,8 @@ function initSearch() {
         if (e.key === "Enter") {
           const q = e.target.value.trim().toLowerCase();
           if (!q) return;
-          // find item anywhere
           const matches = [];
           DATA.states.forEach(s => {
-            // check state
             if (s.name_en.toLowerCase().includes(q) || (s.name_hi && s.name_hi.toLowerCase().includes(q))) {
               matches.push({type:"state", name:s.name_en, id:s.id});
             }
@@ -638,7 +1029,6 @@ function initSearch() {
           if (!matches.length) {
             showModal(`<h3>No results</h3><p>No matches found for "${htmlEscape(q)}". Try another term.</p>`);
           } else {
-            // show a compact list and link to state or item
             const list = matches.slice(0,20).map(m => {
               const label = `${m.name} — ${m.type}`;
               let href = "#";
@@ -658,7 +1048,6 @@ function initLangToggle() {
       btn.addEventListener("click", () => {
         LANG = LANG === "en" ? "hi" : "en";
         localStorage.setItem("lang", LANG);
-        // simple full refresh to re-render pages with new language
         setLangButtonText();
         location.reload();
       });
@@ -666,14 +1055,17 @@ function initLangToggle() {
     setLangButtonText();
   }
 
+
+
   document.addEventListener("DOMContentLoaded", () => {
   const track = document.querySelector(".carousel-track");
+    if (!track) return;
   const slides = Array.from(track.children);
   const prevButton = document.querySelector(".carousel-arrow.left");
   const nextButton = document.querySelector(".carousel-arrow.right");
 
   let currentIndex = 0;
-  const slideInterval = 2000; // 2 seconds per slide
+  const slideInterval = 2000;
   let autoSlide;
 
   function showSlide(index) {
@@ -693,7 +1085,6 @@ function initLangToggle() {
     showSlide(prevIndex);
   }
 
-  // Button listeners
   nextButton.addEventListener("click", () => {
     nextSlide();
     resetAutoSlide();
@@ -704,7 +1095,6 @@ function initLangToggle() {
     resetAutoSlide();
   });
 
-  // Auto-play
   function startAutoSlide() {
     autoSlide = setInterval(nextSlide, slideInterval);
   }
@@ -714,7 +1104,54 @@ function initLangToggle() {
     startAutoSlide();
   }
 
-  // Start carousel
   showSlide(0);
   startAutoSlide();
 });
+
+function showMapPopup(embedCode, name) {
+    const newWindow = window.open("", "_blank", "width=800,height=600,scrollbars=no");
+
+    if (newWindow) {
+        const htmlContent = `
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>${name} Location</title>
+                <style>
+                    body { margin: 0; overflow: hidden; font-family: sans-serif; }
+                    iframe { width: 100%; height: 100vh; border: none; }
+                    .back-button {
+                        position: fixed;
+                        top: 15px;
+                        left: 15px;
+                        z-index: 1000;
+                        background: rgba(0, 0, 0, 0.65);
+                        color: white;
+                        padding: 10px 16px;
+                        border: none;
+                        border-radius: 50px;
+                        cursor: pointer;
+                        font-size: 16px;
+                        font-weight: 500;
+                        box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+                        transition: background-color 0.2s;
+                    }
+                    .back-button:hover {
+                        background: rgba(0, 0, 0, 0.8);
+                    }
+                </style>
+            </head>
+            <body>
+                <button class="back-button" onclick="window.close()">← Back</button>
+
+                ${embedCode}
+            </body>
+            </html>
+        `;
+        newWindow.document.write(htmlContent);
+        newWindow.document.close();
+    } else {
+        showNotification("Pop-up was blocked. Please allow pop-ups for this site.", "warning");
+    }
+}

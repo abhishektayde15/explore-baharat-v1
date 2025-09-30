@@ -111,9 +111,12 @@ button:hover,
 
 /* ---------- CARDS ---------- */
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1rem;
+    display: grid;
+    gap: 1.5rem; 
+   
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    /* minmax(280px, 1fr): Minimum width 280px rakhega. Agar space hai toh 1fr (poora space) lega, 
+       lekin 280px se zyada ho toh agla card adjust hoga. */
 }
 
 .card {
@@ -213,4 +216,80 @@ button:hover,
   #stateBanner div {
     flex-direction: column;
   }
+}
+
+
+.vr-card {
+    
+    max-width: 400px; 
+    margin: 0 auto; 
+}
+#vrToursGrid {
+    /* Iss ID par bhi minmax property apply karein */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+/* VR View Button Styling */
+.vr-button {
+  display: block;
+  width: 90%;
+  margin: 0.8rem auto 0;
+  padding: 0.5rem;
+  /* Colors from your app.css variables */
+  background-color: var(--primary, #2563eb); 
+  color: white;
+  border: none;
+  border-radius: var(--radius, 12px);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.1s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.vr-button:hover {
+  background-color: var(--primary-hover, #1d4ed8);
+  transform: translateY(-1px);
+}
+.btn-primary, .btn-secondary {
+    
+    flex-shrink: 0; 
+    border-radius: 8px;
+    padding: 0.5rem 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.btn-primary {
+    background: #4f46e5; /* Primary color */
+    color: #fff;
+    border: none;
+}
+
+.btn-secondary {
+    background: #6b7280; /* Secondary (Gray) color for 'View Location' */
+    color: #fff;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background: #4b5563; /* Darker gray on hover */
+}
+
+.card .view-map-button {
+    background-color: #6b7280; /* Grayish-blue color */
+    color: white;
+    padding: 0.5rem 1.2rem;     /* Explore button jaisi padding */
+    border-radius: 8px;
+    border: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.card .view-map-button:hover {
+    background-color: #4b5563; /* Hover par dark color */
 }
