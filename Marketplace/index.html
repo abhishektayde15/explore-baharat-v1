@@ -7,38 +7,49 @@
     <title>Explore Bharat E-Mart</title>
     <link rel="icon" type="image/x-icon" href="images/logo.jpg" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="../common.js" defer></script>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <header class="topbar">
-        <div class="container header-inner">
-            <div class="logo"><a href="https://rajgour617.github.io/Explore-Bharat/">Explore<span class="accent">Bharat</span></a></div>
-            <div class="user-actions">
-                <div class="toggle-switch">
-                    <span id="role-label-buyer">Buyer</span>
-                    <label class="switch">
-                        <input type="checkbox" id="user-role-toggle">
-                        <span class="slider round"></span>
-                    </label>
-                    <span id="role-label-seller">Seller</span>
-                </div>
-                <div id="guest-view">
-                    <button class="btn-link" id="signin-btn-open">Sign In</button>
-                    <button class="btn" id="signup-btn-open">Sign Up</button>
-                </div>
-                <div id="user-view" style="display: none;">
-                    <span class="points-display">💎 <span id="bharat-points">0</span> Points</span>
-                    <button class="icon-btn" id="open-wishlist" aria-label="Open wishlist">❤️ (<span id="wishlist-count">0</span>)</button>
-                    <button class="icon-btn" id="signout-btn" aria-label="Sign Out">Logout</button>
-                </div>
-                <div class="cart-action">
-                    <button id="open-cart" class="icon-btn" aria-label="Open cart">🛒 (<span id="cart-count">0</span>)</button>
-                </div>
+   <header class="topbar">
+    <div class="container header-inner">
+        <div class="logo">
+            <a href="https://rajgour617.github.io/Explore-Bharat/">Explore<span class="accent">Bharat</span></a>
+        </div>
+
+        <div class="user-actions" id="nav-links">
+            <div class="toggle-switch">
+                <span id="role-label-buyer">Buyer</span>
+                <label class="switch">
+                    <input type="checkbox" id="user-role-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span id="role-label-seller">Seller</span>
+            </div>
+            <div id="guest-view">
+                <button class="btn-link" id="signin-btn-open">Sign In</button>
+                <button class="btn" id="signup-btn-open">Sign Up</button>
+            </div>
+            <div id="user-view" style="display: none;">
+                <span class="points-display">💎 <span id="bharat-points">0</span> Points</span>
+                <button class="icon-btn" id="open-wishlist" aria-label="Open wishlist">❤️ (<span id="wishlist-count">0</span>)</button>
+                <button class="icon-btn" id="signout-btn" aria-label="Sign Out">Logout</button>
+            </div>
+            <div class="cart-action">
+                <button id="open-cart" class="icon-btn" aria-label="Open cart">🛒 (<span id="cart-count">0</span>)</button>
             </div>
         </div>
-    </header>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+
+    </div>
+</header>
 
     <main class="container">
         <div id="buyer-view">

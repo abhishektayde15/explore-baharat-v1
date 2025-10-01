@@ -851,24 +851,38 @@ function renderHomeStatesGrid(states) {
 // ===============================================
 // ## GAMIFICATION & POINTS SYSTEM (FINAL VERSION) ##
 // ===============================================
+// ===============================================
+// ## GAMIFICATION & POINTS SYSTEM (FINAL VERSION) ##
+// ===============================================
+
+// ===============================================
+// ## GAMIFICATION & POINTS SYSTEM (FINAL VERSION) ##
+// ===============================================
 
 document.addEventListener('DOMContentLoaded', () => {
-    updatePointsDisplay();
+    // Bell icon par click event lagayein
     const pointsBell = document.getElementById('pointsBell');
     if(pointsBell) {
         pointsBell.addEventListener('click', showPointsModal);
     }
 });
 
+// Points ko get karne ka aam function
 function getPoints() {
-    return parseInt(localStorage.getItem('bharatPoints') || '0');
+    return parseInt(localStorage.getItem('quizScore') || '0');
 }
 
+// Points ko save karne ka aam function
 function savePoints(points) {
-    localStorage.setItem('bharatPoints', points);
-    updatePointsDisplay();
+    localStorage.setItem('quizScore', points);
+    
+    // common.js mein maujood function ko call karke display update karein
+    if (typeof updateScoreDisplay === 'function') {
+        updateScoreDisplay();
+    }
 }
 
+// Points add karne ka aam function
 window.addPoints = function(amount, message) {
     let currentPoints = getPoints();
     currentPoints += amount;
@@ -878,29 +892,22 @@ window.addPoints = function(amount, message) {
     }
 }
 
-function updatePointsDisplay() {
-    const pointsCounter = document.getElementById('pointsCounter');
-    if (pointsCounter) {
-        pointsCounter.textContent = getPoints();
-    }
-}
-
+// State page visit karne par points dene waala code
 const originalRenderStatePage = window.renderStatePage;
 window.renderStatePage = function(stateId) {
     if (stateId) {
-        const stamps = JSON.parse(sessionStorage.getItem('culturalPassport') || '{}');
+        const stamps = JSON.parse(localStorage.getItem('culturalPassport') || '{}');
         if (!stamps[stateId]) {
-             addPoints(1, 'Stamp Collected! You earned 1 point for visiting a new state!');
+             addPoints(1, 'Stamp Collected! +1 point for visiting a new state!');
              stamps[stateId] = true;
-             sessionStorage.setItem('culturalPassport', JSON.stringify(stamps));
+             localStorage.setItem('culturalPassport', JSON.stringify(stamps));
         }
     }
+    // Purane function ko waise hi chalayein
     if(originalRenderStatePage) {
        originalRenderStatePage.apply(this, arguments);
     }
 };
-
-
 })();
 
 function setupVRViewButtons() {

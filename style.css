@@ -60,7 +60,7 @@ img {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 2rem;
+    padding: 1rem 1.5rem; /* Adjusted padding for mobile */
     background-color: rgba(255, 255, 255, 0.8);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border-color);
@@ -68,6 +68,7 @@ img {
     top: 0;
     z-index: 100;
     width: 100%;
+    flex-wrap: wrap; /* Allow wrapping on small screens */
 }
 
 .brand {
@@ -88,7 +89,10 @@ img {
 .top-controls {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
+    gap: 1rem; /* Adjusted gap for mobile */
+    width: 100%; /* Full width on mobile */
+    justify-content: space-between; /* Space out items */
+    margin-top: 1rem; /* Add margin for spacing */
 }
 
 .top-nav {
@@ -96,6 +100,14 @@ img {
 }
 
 @media (min-width: 768px) {
+    .site-header {
+        flex-wrap: nowrap; /* No wrapping on larger screens */
+        padding: 1rem 2rem;
+    }
+    .top-controls {
+        width: auto; /* Auto width on larger screens */
+        margin-top: 0;
+    }
     .top-nav {
         display: flex;
         gap: 1.5rem;
@@ -119,9 +131,17 @@ img {
     padding: 0.5rem 0.75rem;
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
-    min-width: 180px;
+    width: 100%; /* Full width on mobile */
     font-size: 0.9rem;
 }
+
+@media (min-width: 768px) {
+    #globalSearch {
+        min-width: 180px;
+        width: auto;
+    }
+}
+
 
 /* --- Buttons --- */
 .btn {
@@ -188,7 +208,7 @@ img {
     width: 100%;
     height: 100%;
     background-color: rgba(0, 0, 0, 0.5);
-    z-index: 1; /* Badlav yahan hai */
+    z-index: 1; 
 }
 
 .hero-content-centered {
@@ -198,17 +218,27 @@ img {
 
 .hero-content-centered h2 {
     color: var(--white);
-    font-size: 2.5rem;
+    font-size: 2rem; /* Adjusted font size */
     text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
     margin-bottom: 1rem;
 }
 
 .hero-content-centered .lead {
-    font-size: 1.25rem;
+    font-size: 1.1rem; /* Adjusted font size */
     font-weight: 400;
     color: rgba(255, 255, 255, 0.9);
     margin-bottom: 2rem;
 }
+
+@media (min-width: 768px) {
+    .hero-content-centered h2 {
+        font-size: 2.5rem;
+    }
+    .hero-content-centered .lead {
+        font-size: 1.25rem;
+    }
+}
+
 
 .cta-row {
     display: flex;
@@ -252,7 +282,7 @@ section h2, section h3 {
     text-align: center;
     font-size: 2.25rem;
     margin-bottom: 2rem;
-    color: var(--text-dark); /* Changed from secondary-brand for better contrast */
+    color: var(--text-dark);
 }
 
 /* --- Cards --- */
@@ -497,11 +527,30 @@ footer {
 }
 .state-banner {
     background: var(--white);
-    padding: 2rem;
+    padding: 1rem; /* Padding kam kiya mobile ke liye */
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-md);
     margin: 2rem 0;
 }
+
+
+/* === YEH WOH CODE HAI JO DESKTOP VIEW BANATA HAI === */
+.state-details {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.state-details img {
+    width: 400px;
+    height: auto;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    flex-shrink: 0;
+}
+.state-text {
+    flex-grow: 1;
+}
+/* ======================================================= */
 
 
 /* --- AI Chat Button --- */
@@ -612,4 +661,38 @@ footer {
 }
 .copy-coupon-btn {
     width: 100%;
+}
+.points-bell-button {
+  font-size: 1.2rem; 
+  padding: 8px 12px;
+}
+
+/* Points waale Number ko Red Color Dein */
+#user-score {
+  color: #e63946; 
+  font-weight: bold; 
+  margin-left: 2px;
+}
+
+/* --- Media Queries (Responsive Code) --- */
+
+@media (max-width: 768px) {
+    /* === YEH WOH CODE HAI JO MOBILE VIEW THEEK KAREGA === */
+    .state-details {
+        flex-direction: column; /* Image aur text ko upar-neeche kar dega */
+    }
+    .state-details img {
+        width: 100%; /* Image poori chaudai le lega */
+        height: auto;
+    }
+    .state-banner {
+        padding: 1rem;
+    }
+    /* ===================================================== */
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
 }

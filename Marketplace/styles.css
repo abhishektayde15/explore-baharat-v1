@@ -859,3 +859,113 @@ body {
     color: #e53935; /* Naya Red Color */
     font-weight: 700; /* Number ko thoda bold banane ke liye */
 }
+/* --- Responsive Styles for Mobile --- */
+/* --- Responsive Navbar (FIXED) --- */
+@media (max-width: 850px) {
+    .site-header {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 1rem;
+    }
+
+    .brand {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+
+    .top-controls {
+        flex-direction: column;
+        width: 100%;
+        gap: 1rem;
+    }
+
+    .top-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        width: 100%;
+        order: 2; /* Nav ko search ke neeche rakhega */
+    }
+
+    .search-lang {
+        width: 100%;
+        order: 1; /* Search ko upar rakhega */
+    }
+
+    #globalSearch {
+        width: 100%;
+    }
+
+    .points-hub {
+        order: 3; /* Points bell ko sabse neeche rakhega */
+    }
+}
+/* ====== Responsive Navbar Styles ====== */
+
+/* Hamburger Icon Styling */
+.hamburger {
+    display: none; /* Default रूप से छिपा रहेगा */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001; /* सबसे ऊपर रखने के लिए */
+}
+
+.hamburger .line {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 5px 0;
+    transition: all 0.3s ease-in-out;
+}
+
+/* 850px से छोटी स्क्रीन के लिए Styles */
+@media (max-width: 850px) {
+    .header-inner {
+        flex-wrap: wrap; /* Items को अगली लाइन में भेजने के लिए */
+    }
+
+    .user-actions {
+        display: none; /* Nav links को छिपा दें */
+        flex-direction: column;
+        width: 100%;
+        background: white;
+        padding: 20px 0;
+        position: absolute;
+        top: 65px; /* Navbar की height के नीचे */
+        left: 0;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+    
+    .user-actions.active {
+        display: flex; /* Hamburger पर क्लिक होने पर दिखाएँ */
+    }
+
+    .user-actions > div {
+        margin: 10px 0;
+        justify-content: center;
+    }
+
+    .hamburger {
+        display: block; /* Hamburger को सिर्फ मोबाइल पर दिखाएँ */
+        position: absolute;
+        right: 18px; /* इसे दाईं ओर सेट करें */
+        top: 14px;
+    }
+
+    /* Hamburger to Cross (X) Animation */
+    .hamburger.active .line:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    .hamburger.active .line:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .line:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+}

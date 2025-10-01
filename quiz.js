@@ -85,7 +85,15 @@ document.addEventListener('DOMContentLoaded', () => {
             endQuiz();
         }
     });
-
+   function showScore() {
+    resetState();
+    questionElement.innerHTML = `You scored ${score} out of ${questions.length}!`;
+    nextButton.innerHTML = "Play Again";
+    nextButton.style.display = "block";
+    
+    // Sunishchit karein ki yeh line bilkul aisi hai
+    localStorage.setItem('quizScore', score); 
+}
     function endQuiz() {
         questionText.textContent = `Quiz Finished! You scored ${score} out of ${currentQuestions.length}.`;
         optionsContainer.innerHTML = '';
@@ -104,4 +112,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     startQuiz();
+    
+    
 });
